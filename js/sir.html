@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <input type="text" id="tx" />
+    <input type="submit" id="su" />
+    <div>
+      <div class="me1">
+        <p>dsfsdfs</p>
+        <button class="dt">delete</button>
+      </div>
+      <div class="me2">
+        <p>dsfdsaf</p>
+        <button class="dt">delete</button>
+      </div>
+      <div class="me3">
+        <p>kjfj</p>
+        <button class="dt">delete</button>
+      </div>
+    </div>
+  </body>
+  <script>
+    var x = document.querySelector("body");
+    x.addEventListener("click", function (e) {
+      var el = e.target;
+      if (e.target.className == "dt") {
+        var me = el.parentElement;
+        console.log(me);
+        var k = me.parentElement;
+        console.log(k);
+        k.removeChild(me);
+      }
+    });
+    var k = document.querySelector("#su");
+    k.addEventListener("click", function () {
+      var b = document.querySelector("#tx").value;
+      var x = document.querySelector("div").innerHTML;
+    document.querySelector("div").innerHTML+= `<div><p>${b}</p> <button class="dt">delete</button></div>`;
+      document.querySelector("#tx").value = "";
+    });
+  </script>
+</html>

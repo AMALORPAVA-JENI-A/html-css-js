@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+    </style>
+</head>
+<body>
+   
+   
+    <button id="b">login</button>
+    <button id="b1">register</button>
+ <div id="full">
+    <div id="log" style="display: none;"><p>login</p><input type="text" id="g"/><input type="password"autofocus required placeholder="password"/><input type="password" id="g1"/></div>
+    <div id="reg" style="display: none;"><p>register</p><input type="text" id="g1"/></div>
+ </div>
+</body>
+<script>
+var a=document.querySelector("#b");
+var a1=document.querySelector("#b1");
+var n=document.querySelector("#par1");
+var d=document.querySelector("#log");
+var d1=document.querySelector("#reg");
+a.addEventListener("click",function(e)
+{
+var a=e.target.innerHTML;
+ if(a.innerHTML=="login")
+    {
+        // d1.style.display='none';
+d.style.display='block';
+    }
+//     else{
+//         d1.style.display='block';
+// d.style.display='none';
+//     }
+ }
+    )
+
+// a1.addEventListener("click",function()
+//     {
+//         d1.style.display='block';
+//         d.style.display='none';
+//     }
+//     )
+</script>
+</html>

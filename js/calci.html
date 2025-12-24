@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="x">
+<p></p>
+</body>
+<script>
+    var c=document.querySelector("#x")
+    c.addEventListener("keyup",function(e)
+    {
+    var nu=e.target.value;
+     console.log(nu);
+    var m=nu.split('');
+    
+    console.log(m);
+        
+          if(m.includes('=')){
+            var r= eval(nu);
+            console.log(r);
+          document.querySelector("p").innerHTML=r;
+         }
+         
+    
+ }
+         
+)
+</script>
+</html>

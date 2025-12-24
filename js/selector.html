@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    p{
+        color: aquamarine;
+    }
+</style>
+</head>
+<body>
+    <input type="text" id="t1"/>
+    <input type="submit" id="su"/>
+   <p>asfwffaf</p>
+   <p id="p1">fsqr </p> 
+    <p>grwrgg</p>
+  
+</body>
+<script>
+//   document.querySelector("p").innerHTML="jesy";
+//   document.querySelector("p").style.color="black";
+//   document.querySelector("#p1").innerHTML="this is me";
+ var s= document.querySelector("#su");
+ console.log(s);
+ s.addEventListener("click",function(){
+var d=document.querySelector("#t1").value;
+console.log(d);
+ }
+ );
+ s.addEventListener("mouseover",function()
+ {
+    console.log("over");
+ })
+ s.addEventListener("mouseout",function()
+ {
+    console.log("mouseout");
+ });
+
+
+  
+</script>
+</html>

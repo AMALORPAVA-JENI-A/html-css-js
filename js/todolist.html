@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+table,th,td{
+border: 1px solid black;
+}
+    </style>
+</head>
+<body>
+    <input type="text" id="todo"/>
+    <input type="submit" id="sub"/>
+    <table>
+        <thead>
+            <tr>
+                <th>s.no</th>
+                <th>todo</th>
+                <th>date and time</th>
+                <th>delete</th>
+                <th>print</th>
+            </tr>
+         </thead>
+        <tbody>
+               
+        </tbody>
+    </table>
+    <p></p>
+</body>
+<script>
+
+    var a=document.querySelector("#sub");
+    n=0;
+    a.addEventListener("click",function(){
+        n++;
+    var b=document.querySelector("#todo").value;
+    var k=new Date();
+  var h=  k.getFullYear() + "-" + String(k.getMonth() + 1).padStart(2, "0") +"-" +String(k.getDate()).padStart(2, "0")+"-"+k.getHours()+":"+k.getMinutes()+":"+k.getSeconds();
+ var c=document.querySelector("tbody").innerHTML+=`<tr><td> ${n} </td><td> ${b} </td><td>   ${h} </td><td> <button class="dt">delete</button> </td><td><button class="pr">print</button> </td>   </tr>`;
+ document.querySelector("#todo").value="";
+    } );
+    var x=document.querySelector("table");
+    x.addEventListener("click",function(e)
+    {
+        var s=e.target;
+        if(e.target.className==="dt"){
+        console.log(s);
+        var t=s.parentElement;
+        console.log(t);
+        var u=t.parentElement;
+        console.log(u)
+        u.remove();
+        }
+    })
+    var xp=document.querySelector("table");
+    x.addEventListener("click",function(e)
+    {
+        var sp=e.target;
+        console.log(sp);
+        if(e.target.className==="pr"){
+        console.log(sp);
+        var tp=sp.parentElement;
+        console.log(tp);
+        var ur=tp.parentElement;
+        console.log(ur);
+        // var childElement = ur.querySelector('#index'); 
+// var childData = childElement.textContent;
+console.log(childData);
+        document.querySelector("p").innerHTML="id:"+"<br/>todo:"+"<br/>date of creation:";
+
+        }
+    })
+
+   
+</script>
+</html>

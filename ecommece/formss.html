@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Background Color</title>
+    <p id="currcolor">Color:</p>
+
+</head>
+<body>
+
+    <button id="changeBgButton" onclick="random()">Change the background</button>
+
+    <script>
+        function random()
+        {
+        const button = document.getElementById('changeBgButton');
+            const randomColor = '#' + Math.floor(Math.random() * 16777215).toString(16);
+            document.body.style.backgroundColor = randomColor;
+               // Display the current color code in the paragraph element
+               const currentColor = document.getElementById('currcolor');
+            currentColor.textContent = randomColor;
+
+    }
+    </script>
+
+</body>
+</html>
